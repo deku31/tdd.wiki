@@ -930,7 +930,7 @@ margin-left:1.0cm;margin-bottom:.0001pt;line-height:normal'>&nbsp;</p>
 
 <p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
 margin-left:1.0cm;margin-bottom:.0001pt;line-height:normal'><img border=0
-width=624 height=229 id="https://github.com/deku31/tdd/blob/main/TDD template_files/image003.png"></p>
+width=624 height=229 id="Picture 3" src="https://github.com/deku31/tdd/blob/main/TDD%20template_files/activity%20diagram.jpg"></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
 normal'>&nbsp;</p>
